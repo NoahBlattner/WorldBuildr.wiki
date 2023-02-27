@@ -10,7 +10,8 @@ A gauche, se trouve le panneau d'action. Celui-ci permet d'effectuer d'actions d
 ### Création et suppression
 <table><tr>
 <td rowspan=3>
-![image](https://user-images.githubusercontent.com/75910757/221504480-d1182992-e8bc-4373-8d0f-d2e28bc5c0c2.png)
+![image](https://user-images.githubusercontent.com/75910757/221505034-da9338d2-b389-4b3c-9e5d-08c66bddcc5a.png)
+
 <td>
 <td>Ajouter un sprite : Ouvre l'explorateur de fichier et vous demande de choisir une image. 
 </tr> </table>
