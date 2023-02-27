@@ -42,8 +42,10 @@ Si aucune image n'est sélectionné, les champs d'édition sont désactivé.
 
 ### Taille
 ![image](https://user-images.githubusercontent.com/75910757/221510588-71f3a7c6-9e0d-45b1-ad40-5d934a163ff2.png) 
+
 Affiche et modifie le multiplicateur de taille de l'image. Sa valeur est limité entre 0.05 et 10. Ce champs peut contenir un nombre à virgule.
 
 ### Rotation
 ![image](https://user-images.githubusercontent.com/75910757/221511414-a923e762-6f57-4dba-a125-99633a6d22bd.png) 
+
 Affiche et modifie la rotation de l'image en degrés. Sa valeur est limité entre 0 et 360. Ce champs ne peut contenir que de nombres réel.
