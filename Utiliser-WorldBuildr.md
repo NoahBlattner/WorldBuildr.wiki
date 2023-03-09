@@ -7,7 +7,7 @@ A gauche, se trouve le panneau d'action. Celui-ci permet d'effectuer d'actions d
 
 ### Gestion de fichier
 ![image](https://user-images.githubusercontent.com/75910757/224048075-d51781ba-6a13-42b3-b856-711ff58ce0ba.png)
-1. <div id="sauvegarder"/> Sauvegarder : Ouvre l'explorateur de fichier et demande de choisir un dossier de sauvegarde. Le niveau est sauvegardé dans le dossier choisi dans un fichier JSON.
+1. <div id="custom-sauvegarder"/> Sauvegarder : Ouvre l'explorateur de fichier et demande de choisir un dossier de sauvegarde. Le niveau est sauvegardé dans le dossier choisi dans un fichier JSON.
 2. Charger : Ouvre l'explorateur de fichier et demande de choisir un fichiers JSON. Le fichier est ensuite chargé dans l'éditeur. Ceci remplace l'état actuel de l'éditeur.
 2. Importer : Ouvre l'explorateur de fichier et demande de choisir un fichiers JSON. Le fichier est ensuite chargé dans l'éditeur. Contrairement à l'action "Charger", celle-ci ajoute les données à l'editeur sans remplacer l'état actuel.
 
