@@ -32,7 +32,12 @@ A gauche, se trouve le panneau d'action. Celui-ci permet d'effectuer d'actions d
 1. Ajouter un arrière-plan : Ouvre l'explorateur de fichier et demande de choisir une image. Si l'image est valide, elle est copié dans le dossier du projet actuel et ensuite mis en arrière fond dans l'éditeur. Cette image est fixe et ne peut pas être modifié comme les autres. Si une image est déjà en arrière-fond, elle est remplacé.
 2. Supprimer l'arrière-plan : Supprime l'image mis en arrière-fond dans l'éditeur. Cette action ne supprime pas le fichier depuis le dossier du projet.
 3. Changer la taille : Ouvre un dialogue permettant de changer la taille de la scène.
-![image](https://user-images.githubusercontent.com/75910757/224051476-b1699655-fdf3-4054-a58c-6a41d72af457.png)
+
+### Options
+![image](https://user-images.githubusercontent.com/75910757/224051989-ae3d8193-cae7-44a3-8206-04455af1bd8b.png)
+1. Aligner aux sprites : Si cette case est coché, un sprite déplacé s'aligne aux autres sprites présents dans la scène
+2. Utiliser la grille : Si cette case est coché, un sprite déplacé s'aligne sur une grille invisible.
+3. Taille de la grille : Définit la taille des cellules de la grille activé par l'option precédante.
 
 ## Panneau de détails
 En dessous de la scène, se trouve le menu de détails. Celui-ci permet de visionner et de modifier les détails de la dernière image sélectionnée.
