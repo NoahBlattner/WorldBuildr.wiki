@@ -1,1 +1,21 @@
-# Créer et importer des niveau dans son jeu
+# Importer des niveau dans votre projet
+Cette page explique comment vous pouvez importer les niveaux créé dans votre projet.
+
+## Fichiers
+Transfert des fichier depuis WorldBuildr vers votre projet.
+
+1. Copiez le fichier de sauvegarde de votre niveau dans votre projet.
+2. Copiez les images depuis la dossier "res/images" dans les dossiers de WorldBuildr dans le dossier "res/images" de votre projet.
+3. Importez la classe LevelLoader dans votre projet. Vous pouvez trouvez ces classes dans le dossier "exportFiles" de ce GitHub.
+
+## Code
+Génération de niveau.
+
+1. Instanciez un nouveau LevelLoader en lui passant les paramètres suivants : 
+  * La GameScene dans laquelle le niveau doit être généré.
+  * Le chemin du dossier dans lequel se trouvent les fichier de niveaux JSON
+2. Pour ensuite générer un niveau, appelez la fonction "loadLevel" avec en paramètre le nom du niveau (le nom du fichier). L'extension ".json" n'est pas obligatoire. Cette fonction prend en charge la lecture du fichier et la génération des images. 
+3. Vous pouvez ensuite générer de nouveau niveau avec la même instance de LevelLoader. 
+
+Si nécessaire, vous pouvez adapter la classe LevelLoader à vos propre besoin. 
+Par exemple : rendre la classe capable de générer différent sous-classes de Sprite selon le tag.
