@@ -75,6 +75,6 @@ Affiche et modifie l'opacité de l'image. Sa valeur est un pourcentage.
 Ouvre un dialogue qui permet d'éditer la tag de l'image. Ce dialogue permet aussi d'utiliser des tag d'autres sprites
 
 ## Liste des raccourci
-* Ctrl+S : <a href="sauvegarder">Sauvegarder</a>. Si le niveau a déjà été sauvegardé, l'explorateur de fichier n'est pas ouvert et la sauvegarde est effectué sur le fichier chargé
-* CTRL+Shift+S : <a href="sauvegarder">Sauvegarder</a>. Si shift est appuyé lors du Ctrl+S, l'explorateur de fichier est ouvert même si un chemin par défaut est défini.
+* Ctrl+S : <a href="#sauvegarder">Sauvegarder</a>. Si le niveau a déjà été sauvegardé, l'explorateur de fichier n'est pas ouvert et la sauvegarde est effectué sur le fichier chargé
+* CTRL+Shift+S : <a href="#sauvegarder">Sauvegarder</a>. Si shift est appuyé lors du Ctrl+S, l'explorateur de fichier est ouvert même si un chemin par défaut est défini.
 
