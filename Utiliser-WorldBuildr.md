@@ -74,5 +74,3 @@ Affiche et modifie l'opacité de l'image. Sa valeur est un pourcentage.
 
 Ouvre un dialogue qui permet d'éditer la tag de l'image. Ce dialogue permet aussi d'utiliser des tag d'autres sprites
 
-![image](https://user-images.githubusercontent.com/75910757/224055166-601ac375-ddfd-42c8-8d21-79676c0a5ae6.png)
-
