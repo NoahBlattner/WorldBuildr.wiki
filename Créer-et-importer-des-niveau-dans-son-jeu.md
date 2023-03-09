@@ -19,5 +19,4 @@ Génération de niveau.
 ![image](https://user-images.githubusercontent.com/75910757/224104941-d6f9b4e0-6d3c-45db-86de-0fb19a0f15ad.png)
 3. Vous pouvez ensuite générer de nouveau niveau avec la même instance de LevelLoader. 
 
-Si nécessaire, vous pouvez adapter la classe LevelLoader à vos propre besoin. 
-Par exemple : rendre la classe capable de générer différent sous-classes de Sprite selon le tag.
+Si vous avez appliqué des tags sur vos images, il est nécessaire d'adapter la classe LevelLoader à prendre ceci en compte. Il sera ainsi possible par exemple, de générer une sous-classe spécifique selon le tag (générer un Player au lieu d'un Sprite si le tag est "player").
