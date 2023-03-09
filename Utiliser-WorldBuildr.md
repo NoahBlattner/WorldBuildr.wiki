@@ -63,3 +63,13 @@ Affiche et modifie le multiplicateur de taille de l'image. Sa valeur est limité
 ![image](https://user-images.githubusercontent.com/75910757/221511414-a923e762-6f57-4dba-a125-99633a6d22bd.png) 
 
 Affiche et modifie la rotation de l'image en degrés. Sa valeur est limité entre 0 et 360. Ce champs ne peut contenir que de nombres réel.
+
+### Opacité
+![image](https://user-images.githubusercontent.com/75910757/224054558-628cfd5f-6099-487c-8f17-35b8d5fc9e7a.png)
+
+Affiche et modifie l'opacité de l'image. Sa valeur est un pourcentage. 
+
+### Tags
+![image](https://user-images.githubusercontent.com/75910757/224054686-639386b8-1b6b-44a6-9a71-2e23b219f2d9.png)
+
+Ouvre un dialogue qui permet d'éditer la tag de l'image. Ce dialogue permet aussi d'utiliser des tag d'autres sprites
