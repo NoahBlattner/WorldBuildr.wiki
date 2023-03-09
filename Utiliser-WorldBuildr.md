@@ -2,6 +2,20 @@
 Au démarrage de WorldBuildr, l'interface suivant vous est présentée :
 ![image](https://user-images.githubusercontent.com/75910757/224047235-2240325f-b407-49b6-a57b-1492f3988bdf.png)
 
+## Liste des raccourci
+* Ctrl+S : Sauvegarder. Si le niveau a déjà été sauvegardé, l'explorateur de fichier n'est pas ouvert et la sauvegarde est effectué sur le fichier chargé
+* Ctrl+Shift+S : Sauvegarder. Si shift est appuyé lors du Ctrl+S, l'explorateur de fichier est ouvert même si un chemin par défaut est défini.
+* Ctrl+I : Importer.
+* Ctrl+O : Charger.
+* Ctrl+N : Ajouter une image.
+* Ctrl+V : Dupliquer la selection.
+* Ctrl+[Flèche]+V : Dupliquer la selection. Les images dupliqué sont aligné dans la direction de la flèche appuyée.
+* Delete : Supprimer la selection.
+* Ctrl+Z : Annuler la dernière action.
+* Ctrl+Y : Rétablir la dernière action annulée.
+* Ctrl+A : Tout sélectionner.
+* Escape : Tout désélectionner.
+
 ## Panneau d'action
 A gauche, se trouve le panneau d'action. Celui-ci permet d'effectuer d'actions différentes dans l'éditeur comme l'ajout et la suppression d'une image.
 
@@ -73,17 +87,3 @@ Affiche et modifie l'opacité de l'image. Sa valeur est un pourcentage.
 ![image](https://user-images.githubusercontent.com/75910757/224054686-639386b8-1b6b-44a6-9a71-2e23b219f2d9.png)
 
 Ouvre un dialogue qui permet d'éditer la tag de l'image. Ce dialogue permet aussi d'utiliser des tag d'autres sprites
-
-## Liste des raccourci
-* Ctrl+S : Sauvegarder. Si le niveau a déjà été sauvegardé, l'explorateur de fichier n'est pas ouvert et la sauvegarde est effectué sur le fichier chargé
-* Ctrl+Shift+S : Sauvegarder. Si shift est appuyé lors du Ctrl+S, l'explorateur de fichier est ouvert même si un chemin par défaut est défini.
-* Ctrl+I : Importer.
-* Ctrl+O : Charger.
-* Ctrl+N : Ajouter une image.
-* Ctrl+V : Dupliquer la selection.
-* Ctrl+[Flèche]+V : Dupliquer la selection. Les images dupliqué sont aligné dans la direction de la flèche appuyée.
-* Delete : Supprimer la selection.
-* Ctrl+Z : Annuler la dernière action.
-* Ctrl+Y : Rétablir la dernière action annulée.
-* Ctrl+A : Tout sélectionner.
-* Escape : Tout désélectionner.
