@@ -7,7 +7,7 @@ A gauche, se trouve le panneau d'action. Celui-ci permet d'effectuer d'actions d
 
 ### Gestion de fichier
 ![image](https://user-images.githubusercontent.com/75910757/224048075-d51781ba-6a13-42b3-b856-711ff58ce0ba.png)
-1. <span id="sauvegarder">Sauvegarder</span> : Ouvre l'explorateur de fichier et demande de choisir un dossier de sauvegarde. Le niveau est sauvegardé dans le dossier choisi dans un fichier JSON.
+1. <span id="qwert">Sauvegarder</span> : Ouvre l'explorateur de fichier et demande de choisir un dossier de sauvegarde. Le niveau est sauvegardé dans le dossier choisi dans un fichier JSON.
 2. Charger : Ouvre l'explorateur de fichier et demande de choisir un fichiers JSON. Le fichier est ensuite chargé dans l'éditeur. Ceci remplace l'état actuel de l'éditeur.
 2. Importer : Ouvre l'explorateur de fichier et demande de choisir un fichiers JSON. Le fichier est ensuite chargé dans l'éditeur. Contrairement à l'action "Charger", celle-ci ajoute les données à l'editeur sans remplacer l'état actuel.
 
@@ -75,6 +75,6 @@ Affiche et modifie l'opacité de l'image. Sa valeur est un pourcentage.
 Ouvre un dialogue qui permet d'éditer la tag de l'image. Ce dialogue permet aussi d'utiliser des tag d'autres sprites
 
 ## Liste des raccourci
-* Ctrl+S : <a href="#sauvegarder">Sauvegarder</a>. Si le niveau a déjà été sauvegardé, l'explorateur de fichier n'est pas ouvert et la sauvegarde est effectué sur le fichier chargé
+* Ctrl+S : <a href="#qwert">Sauvegarder</a>. Si le niveau a déjà été sauvegardé, l'explorateur de fichier n'est pas ouvert et la sauvegarde est effectué sur le fichier chargé
 * CTRL+Shift+S : <a href="#sauvegarder">Sauvegarder</a>. Si shift est appuyé lors du Ctrl+S, l'explorateur de fichier est ouvert même si un chemin par défaut est défini.
 
