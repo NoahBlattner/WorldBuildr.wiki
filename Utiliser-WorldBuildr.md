@@ -1,6 +1,6 @@
 # Comment utiliser WorldBuildr
 Au démarrage de WorldBuildr, l'interface suivant vous est présentée :
-![image](https://user-images.githubusercontent.com/75910757/224000503-bc64c59f-3b98-4b9b-ba6b-f529555b06e4.png)
+![image](https://user-images.githubusercontent.com/75910757/224047235-2240325f-b407-49b6-a57b-1492f3988bdf.png)
 
 ## Panneau d'action
 A gauche, se trouve le panneau d'action. Celui-ci permet d'effectuer d'actions différentes dans l'éditeur comme l'ajout et la suppression d'une image.
