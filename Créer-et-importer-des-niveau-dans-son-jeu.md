@@ -12,7 +12,7 @@ Transfert des fichier depuis WorldBuildr vers votre projet.
 Génération de niveau.
 
 1. Instanciez un nouveau LevelLoader en lui passant les paramètres suivants : 
-  * La GameScene dans laquelle le niveau doit être généré.
+  * La GameScene dans laquelle les niveaux sont généré.
   * Le chemin du dossier dans lequel se trouvent les fichier de niveaux JSON
 ![image](https://user-images.githubusercontent.com/75910757/224105246-517a00b7-195d-4c26-82c4-6b2f2a1b6cd9.png)
 2. Pour ensuite générer un niveau, appelez la fonction "loadLevel" avec en paramètre le nom du niveau (le nom du fichier). L'extension ".json" n'est pas obligatoire. Cette fonction prend en charge la lecture du fichier et la génération des images. 
