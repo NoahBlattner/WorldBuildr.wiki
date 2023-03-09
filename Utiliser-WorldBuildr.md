@@ -49,9 +49,10 @@ Si aucune image n'est sélectionné, les champs d'édition sont désactivé.
 2. Rotation : Modifie la valeur des intervalles sur le champ de rotation.
 
 ### Position
-![image](https://user-images.githubusercontent.com/75910757/221509750-aa83ed3c-7ea5-4961-ad97-e429bb9bc344.png)
+![image](https://user-images.githubusercontent.com/75910757/224054204-8cc49fc0-7305-4976-8ed1-c65b5b3ec344.png)
 1. X : Affiche et modifie la position horizontale de l'image. Sa valeur est limité à ce que l'image ne sort pas de la scène. Ce champs ne peut que contenir que de nombres réel.
 2. Y : Affiche et modifie la position verticale de l'image. Sa valeur est limité à ce que l'image ne sort pas de la scène. Ce champs ne peut que contenir que de nombres réel.
+3. Z : Affiche et modifie le z-index de l'image. Limité entre 0 et 10000. Ce champs ne peut que contenir que de nombres réel.
 
 ### Taille
 ![image](https://user-images.githubusercontent.com/75910757/221510588-71f3a7c6-9e0d-45b1-ad40-5d934a163ff2.png) 
