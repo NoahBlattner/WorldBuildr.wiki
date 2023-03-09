@@ -5,6 +5,12 @@ Au démarrage de WorldBuildr, l'interface suivant vous est présentée :
 ## Panneau d'action
 A gauche, se trouve le panneau d'action. Celui-ci permet d'effectuer d'actions différentes dans l'éditeur comme l'ajout et la suppression d'une image.
 
+### Gestion de fichier
+![image](https://user-images.githubusercontent.com/75910757/224048075-d51781ba-6a13-42b3-b856-711ff58ce0ba.png)
+1. Sauvegarder : Ouvre l'explorateur de fichier et demande de choisir un dossier de sauvegarde. Le niveau est sauvegardé dans le dossier choisi dans un fichier JSON.
+2. Charger : Ouvre l'explorateur de fichier et demande de choisir un fichiers JSON. Le fichier est ensuite chargé dans l'éditeur. Ceci remplace l'état actuel de l'éditeur.
+2. Importer : Ouvre l'explorateur de fichier et demande de choisir un fichiers JSON. Le fichier est ensuite chargé dans l'éditeur. Contrairement à l'action "Charger", celle-ci ajoute les données à l'editeur sans remplacer l'état actuel.
+
 ### Création et suppression
 ![image](https://user-images.githubusercontent.com/75910757/221505081-bd062541-d40f-4f46-ad02-860bc31184bd.png) 
 1. Ajouter un sprite : Ouvre l'explorateur de fichier et demande de choisir une image. Si l'image est valide, elle est copié dans le dossier du projet actuel et ensuite ajouté à l'éditeur. (Raccourci Ctrl+N)
@@ -21,10 +27,12 @@ A gauche, se trouve le panneau d'action. Celui-ci permet d'effectuer d'actions d
 1. Sélectionner tout les sprites : Sélectionne tout les images. (Raccourci Ctrl+A)
 2. Désélectionner tout les sprites : Désélectionne tout les images. (Raccourcis : Clic droit || Clic gauche sur une zone vide de l'éditeur)
 
-### Autres actions
-![image](https://user-images.githubusercontent.com/75910757/221507572-dcaa8493-f51b-4b27-b478-ca20aac0a80e.png) 
+### Scène
+![image](https://user-images.githubusercontent.com/75910757/224049851-4ec1a8b4-d5c6-4cc3-8b07-5c772f9de926.png)
 1. Ajouter un arrière-plan : Ouvre l'explorateur de fichier et demande de choisir une image. Si l'image est valide, elle est copié dans le dossier du projet actuel et ensuite mis en arrière fond dans l'éditeur. Cette image est fixe et ne peut pas être modifié comme les autres. Si une image est déjà en arrière-fond, elle est remplacé.
 2. Supprimer l'arrière-plan : Supprime l'image mis en arrière-fond dans l'éditeur. Cette action ne supprime pas le fichier depuis le dossier du projet.
+3. Changer la taille : Ouvre un dialogue permettant de changer la taille de la scène.
+![image](https://user-images.githubusercontent.com/75910757/224051476-b1699655-fdf3-4054-a58c-6a41d72af457.png)
 
 ## Panneau de détails
 En dessous de la scène, se trouve le menu de détails. Celui-ci permet de visionner et de modifier les détails de la dernière image sélectionnée.
